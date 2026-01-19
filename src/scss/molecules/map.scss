@@ -1,0 +1,115 @@
+.map{
+
+    position: relative;
+    
+    &__element{
+        width: 100%; 
+        height: 80vh; 
+        z-index: 1; 
+    }
+
+    &__zoom-controls{
+
+        position: absolute;
+        top: 16px;
+        right: 16px;
+        display: flex;
+        flex-direction: column;
+        z-index: 2;
+
+        @media(min-width:769px){
+            top: 24px;
+            right: 24px;
+        }
+
+        button{
+            width: 40px;
+            height: 40px;
+            border: none;
+            background: rgba(255, 255, 255, 0.8);
+            cursor: pointer;
+            font-family: 'Poppins';
+            font-size: 26px;
+
+            @media(min-width:769px){
+                width: 60px;
+                height: 60px;
+            }
+
+            &:hover{
+                background: rgba(255, 255, 255, 1);
+            }
+        }
+        
+    }
+
+    &__footer{
+
+        position: absolute; 
+        bottom: 0; 
+        z-index: 2; 
+        background-color: rgba(255, 255, 255, 0.8); 
+        width: 100%; 
+        padding: 24px; 
+        text-align: center;
+    }
+}
+
+
+// CUSTOM LEAFLET
+
+.leaflet-popup-content-wrapper, .leaflet-popup-tip {
+  box-shadow: 0 3px 14px rgb(0 0 0 / 8%) !important;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 0 !important;
+  padding: 24px 32px !important;
+    font-size: 16px;
+line-height: 19px;
+    background-color: rgba(255, 255, 255, 0.8) !important;
+
+}
+
+.leaflet-container a.leaflet-popup-close-button span{
+    font-size: 18px;
+    color: #0000007d;
+    top: 3px;
+    position: relative;
+    right: 3px;
+
+}
+
+.leaflet-popup-content{
+    margin: 0 !important;
+}
+
+.leaflet-popup{
+    bottom: 0 !important; 
+}
+
+
+.mm-custom--fullwidth{
+
+    .map__footer{
+        position: absolute;
+        padding: 24px;
+    }
+
+    .container{
+        max-width: 100%;
+
+        .row{
+            padding: 0 !important;
+        }
+    }
+
+    .map__element{
+
+        height: 65vh;
+
+        @media(min-width:769px){
+            height: 85vh;
+        }
+    }
+}

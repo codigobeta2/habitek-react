@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    list-style: none; 
+    padding:0; 
+    font-weight: inherit;
+    letter-spacing: inherit;
+    
+}
+
+#root{
+    display: flex;
+    flex-direction: column;
+}
+
+html{
+    font-family: "Rubik", sans-serif !important;
+    overflow-x: hidden;
+    font-size: 15px;
+    line-height:23px;
+    scrollbar-gutter: stable;
+    color: #002C4E;
+    font-weight:350;
+    
+    @media(min-width:769px){
+        font-size: 19px;
+        line-height:25px;
+    }
+}
+
+body{
+    overflow-x: hidden;
+}
+
+a, button{
+    color: inherit;
+    text-decoration: none;
+   
+}
+
+strong{
+    font-weight: 600;
+}
+
+h1, h2, h3, h4, h5, h6{
+    letter-spacing: inherit;
+    font-family: inherit;
+    font-size: inherit;
+}
+
+
+section{
+
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+
+    .mask-color{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0;
+        left: 0;
+        z-index: 1;
+    }
+
+    .mask-img{
+        position: absolute;
+        top: 0;
+        height: 100% !important;
+        object-fit: cover;
+        width: 100%;
+        z-index:0;
+    }
+
+    .container,
+    .container-fluid{
+        z-index:2;
+        position: relative;
+    }
+}
+
+

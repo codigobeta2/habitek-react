@@ -1,0 +1,53 @@
+.image{
+
+    img{
+        width: 100%;
+    }
+
+    min-height: 200px;
+    background-image:url('https://www.codigobeta.es/wp-content/uploads/2025/03/loading-fondo-trans-negro.gif');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 300px;
+}
+
+// CUSTOM
+
+.mi-custom--max-height{
+
+    .image img {
+        object-fit: cover;
+        max-height: 75vw;
+
+        @media(min-width:769px){
+            max-height: 800px;
+        }
+    }
+}
+
+.mi-custom--height-100vh{ 
+
+    .image img {
+        object-fit: cover;
+        height: 75vw;
+
+        @media(min-width:769px){
+            height: 100vh;
+        }
+    }
+}
+
+.mi-custom--full-width{
+
+    .container{
+        max-width:100%;
+
+        .row{
+            padding: 0 !important;
+        }
+    }
+}
+
+.mi-custom--container-width{
+
+}

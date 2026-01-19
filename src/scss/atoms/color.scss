@@ -1,0 +1,386 @@
+.color{
+
+    &-element{
+
+        &--white{
+            color: white;
+        }
+
+        &--black{
+            color: black;
+        }
+
+        &--v1{
+            color: gray;
+        }
+
+        &--v2{
+            color: red;
+        }
+    }
+
+    &-bg{
+
+        &--black{
+            background-color: #002745;
+        }
+
+        &--white{
+            background-color: white;
+        }
+
+
+        &--v3{
+            background-color: black;
+        }
+
+    }
+
+    &-mode{
+
+        &--white{
+
+            color: white;
+
+            .btn{
+                
+                border: 1px solid white;
+                color: #ffffffc7;
+
+                &:hover{
+                    border: 1px solid white;
+                    color: white;
+                }
+
+                &-fill--gray{
+                    color: #ffffffc7;
+                }
+            }
+
+            .text-block__description{
+                color: #ffffff;
+            }
+
+            .custom-buttons button.next,
+            .custom-buttons button.prev{
+                background-image: url('https://www.portfoliodaniel.es/wp-content/uploads/2024/08/arrow-right-white.svg') !important;
+            }
+
+            .custom-buttons button:hover{
+                opacity: 0.6;
+            }
+
+            .slick-dots li.slick-active button:before {
+                opacity: 1;
+                color: white !important;
+            }
+            
+            .slick-dots li button:before{
+                color: white !important;
+            }
+
+            .timeline__element-center:before {
+                border-left: 1px solid white;
+                left: 19px;
+
+                @media(min-width:769px){
+                    left: 5px;
+                }
+            }
+
+            .timeline__element-center span.square{
+                background-color: white;
+                width:11px;
+                height:11px;
+            }
+
+            .accordion-item{
+                border: 1px solid #ffffff73;
+                border-bottom: 0;
+            }
+
+            .accordion{
+                border-bottom: 1px solid #ffffff73;
+            }
+
+            .accordion-title span{
+                background-image: url('https://www.codigobeta.es/wp-content/uploads/2024/08/arrow-right-white.svg');
+            }
+
+            .text-icons__element-icons span{
+                background-image: url('https://www.portfoliodaniel.es/wp-content/uploads/2024/08/icon-star-white.svg');
+            }
+
+            .text-icons__element-icons.star-1 span,
+            .text-icons__element-icons.star-2 span,
+            .text-icons__element-icons.star-3 span,
+            .text-icons__element-icons.star-4 span,
+            .text-icons__element-icons.star-5 span{
+                opacity: 0.2;
+            }
+
+            .grid.separator .grid-col:first-child:before{
+                content: url('https://www.portfoliodaniel.es/wp-content/uploads/2024/10/icn-detail-dots-white.svg');
+                
+                @media(min-width:769px){
+                    content: url('https://www.portfoliodaniel.es/wp-content/uploads/2024/08/icn-detail-dots-vertical-white.svg');
+                }
+            }
+
+            .icon-text span.email{
+                background-image:url('https://www.codigobeta.es/wp-content/uploads/2024/08/icon-email-white.svg');
+            }
+    
+            .icon-text span.phone{
+                background-image:url('https://www.codigobeta.es/wp-content/uploads/2024/08/icon-phone-white.svg');
+            }
+    
+            .icon-text span.whatsapp {
+                background-image: url('https://www.codigobeta.es/wp-content/uploads/2024/11/icon-whatsapp-white.svg');
+            }
+    
+            .icon-text span.tripadvisor {
+                background-image: url('https://www.codigobeta.es/wp-content/uploads/2024/11/icon-tripadvisor-white.svg');
+            }
+    
+            .icon-text span.tumblr {
+                background-image: url('https://www.codigobeta.es/wp-content/uploads/2024/11/icon-tumblr-white.svg');
+            }
+    
+            .icon-text span.facebook {
+                background-image: url('https://www.codigobeta.es/wp-content/uploads/2024/11/icon-facebook-white.svg');
+            }
+    
+            .icon-text span.pinterest {
+                background-image: url('https://www.codigobeta.es/wp-content/uploads/2024/11/icon-pinterest-white.svg');
+            }
+    
+            .icon-text span.x {
+                background-image: url('https://www.codigobeta.es/wp-content/uploads/2024/11/icon-x-white.svg');
+            }
+    
+            .icon-text span.instagram {
+                background-image: url('https://www.codigobeta.es/wp-content/uploads/2024/11/icon-instagram-white.svg');
+            }
+
+            // light icons 
+
+            .icon-text span.light-email{
+                background-image:url('https://www.codigobeta.es/wp-content/uploads/2024/11/icon-light-email-white.svg');
+            }
+    
+            .icon-text span.light-phone{
+                background-image:url('https://www.codigobeta.es/wp-content/uploads/2024/11/icon-light-phone-white.svg');
+            }
+    
+            .icon-text span.light-whatsapp {
+                background-image: url('https://www.codigobeta.es/wp-content/uploads/2024/11/icon-light-whatsapp-white.svg');
+            }
+    
+            .icon-text span.light-tripadvisor {
+                background-image: url('https://www.codigobeta.es/wp-content/uploads/2024/11/icon-light-tripadvisor-white.svg');
+            }
+    
+            .icon-text span.light-tumblr {
+                background-image: url('https://www.codigobeta.es/wp-content/uploads/2024/11/icon-light-tumblr-white.svg');
+            }
+    
+            .icon-text span.light-facebook {
+                background-image: url('https://www.codigobeta.es/wp-content/uploads/2024/11/icon-light-facebook-white.svg');
+            }
+    
+            .icon-text span.light-pinterest {
+                background-image: url('https://www.codigobeta.es/wp-content/uploads/2024/11/icon-light-pinterest-white.svg');
+            }
+    
+            .icon-text span.light-x {
+                background-image: url('https://www.codigobeta.es/wp-content/uploads/2024/11/icon-light-x-white.svg');
+            }
+    
+            .icon-text span.light-instagram {
+                background-image: url('https://www.codigobeta.es/wp-content/uploads/2024/11/icon-light-instagram-white.svg');
+            }
+
+            .image-info__element-content{
+
+                color: black;
+                background-color: #ffffff;
+
+                @media(min-width:992px){
+                    background-color: #fffffff0;
+                }
+            }
+
+            .image-info__element-content:after{
+                border-bottom: 10px solid #fffffff0;
+            }
+
+            .image-info__element-content .btn{
+                border: 1px solid black;
+
+                &:hover{
+                    background-color: black;
+                    color: white;
+                }
+            }
+
+            .grid-col--form-style {
+                background-color: #ffffff1f;
+            }
+
+            .custom-scrollbar::-webkit-scrollbar {
+                width: 3px;
+                background-color: #1a1a1a;
+            }
+
+            .custom-scrollbar::-webkit-scrollbar-thumb {
+                background-color: #3d3d3d;
+            }
+
+            .custom-scrollbar::-webkit-scrollbar-track {
+                -webkit-box-shadow: inset 0 0 6px rgb(46 46 46 / 86%);
+                background-color: #1e1e1e;
+            }
+
+            // sliders
+
+            .slider__navigation .active{
+                background-color: white;
+            }
+
+            .slider__navigation li{
+                background-color: #ffffff3d;
+            }
+
+            .slider-container .arrow{
+                background-image: url('https://www.codigobeta.es/wp-content/uploads/2024/08/arrow-right-white.svg');
+            }
+
+            .slider__element-box-value .star{
+                background-image: url('https://www.codigobeta.es/wp-content/uploads/2024/08/icon-star-white.svg');
+            }
+
+            .slider__element-box-value{
+
+                &.stars-4{
+
+                    & span:last-child{
+                        opacity: 0.25;
+                    }
+                }
+
+                &.stars-3{
+
+                    & span:last-child,
+                    & span:nth-last-child(2){
+                        opacity: 0.25;
+                    }
+                }
+
+                &.stars-2{
+
+                    & span:last-child,
+                    & span:nth-last-child(2),
+                    & span:nth-last-child(3){
+                        opacity: 0.25;
+                    }
+                }
+
+                &.stars-1{
+
+                    & span:last-child,
+                    & span:nth-last-child(2),
+                    & span:nth-last-child(3),
+                    & span:nth-last-child(4){
+                        opacity: 0.25;
+                    }
+                }
+            }
+
+            .grid-col--form-style .wpcf7-form input, .grid-col--form-style .wpcf7-form textarea, .grid-col--form-style .wpcf7-form label {
+                background-color: transparent;
+            }
+
+            .wpcf7-form input, 
+            .wpcf7-form textarea{
+                border: 1px solid #ffffff5e;
+            }
+
+            .wpcf7-form .wpcf7-not-valid {
+                border: 1px solid red;
+            }
+
+            .wpcf7-form.invalid .wpcf7-response-output {
+                background-color: #fc3c3c1f;
+            }
+
+            .grid-col--form-style .wpcf7-form .wpcf7-submit{
+                background-color: white !important;
+                color: black;
+
+                &:hover{
+                    opacity: 0.7;
+                }
+            }
+
+            .wpcf7-form label.up + span input, 
+            .wpcf7-form label.up + span textarea,
+            .wpcf7-form .grid.checkbox .up input{
+                border: 1px solid white;
+            }
+
+            .wpcf7-form input, 
+            .wpcf7-form textarea{
+                color: white;
+            }
+
+            input:-webkit-autofill {
+                color: #fff !important; /* Texto blanco */
+            }
+            
+            /* Para Firefox */
+            input:-moz-autofill {
+                color: #fff !important; /* Texto blanco */
+            }
+            
+            /* Para Safari */
+            input::-webkit-autofill {
+                color: #fff !important; /* Texto blanco */
+            }
+            
+            /* Asegúrate de que también el fondo no se cambie automáticamente */
+            input:-webkit-autofill::first-line {
+                color: #fff !important;
+            }
+
+            .wpcf7-form label.up{
+                left: 24px;
+            }
+
+            .wpcf7-form label.up:after{
+
+                content: "";
+                position: absolute;
+                border-bottom: 3px solid #2e2b2b;
+                bottom: 9px;
+                width: calc(100% + 10px);
+                z-index: -1;
+                left: -6px;
+                border-radius: 20px;
+            
+            }
+
+            .wpcf7-form.sent .wpcf7-response-output { 
+                background-color: #114235ab;
+            }
+
+            .btn{
+                border: 1px solid rgb(255 255 255 / 59%)
+            }
+
+            .slider__element-box{
+                background-image: url('https://www.codigobeta.es/wp-content/uploads/2025/03/loading-fondo-trans-gris.gif');
+            }
+        }
+    }
+}

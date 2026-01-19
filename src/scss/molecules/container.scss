@@ -1,0 +1,41 @@
+.container{
+    
+    width:100%;
+    max-width:1440px;
+    margin: 0 auto;
+
+    &--m{
+        max-width: 600px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    &--l{
+        max-width: 800px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    &--xl{
+        max-width: 1000px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    &--2xl{
+        max-width: 1200px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    &--3xl{
+        max-width: 1440px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    &--center{
+        margin-right: auto;
+        margin-left: auto;
+    }
+}

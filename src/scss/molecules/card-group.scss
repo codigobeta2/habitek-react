@@ -1,0 +1,248 @@
+.card{
+
+    &__image{
+
+        position:relative;
+        height:250px;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: 300px;
+
+        .main-img{
+            width: 100%;
+            object-fit: contain;
+            height: 100%;
+        }
+
+       
+
+        & + .card__info{
+            margin: 24px 0 0 0;
+        }
+
+    }
+
+    &__info{
+
+        padding: 0 16px;
+
+        & > div{
+            margin: 16px 0 0 0;
+
+            &:first-child{
+                margin: 0;
+            }
+        }
+
+        &-header{
+           
+
+            
+        }
+    
+        &-title{
+        }
+    
+        &-description{
+
+            &.custom-scrollbar{
+                max-height: 148px;
+                overflow: auto;
+                padding: 0 16px 0 0;
+            }
+        }
+
+        &-btn{
+            margin: 24px 0 0 0 !important;
+        }
+ 
+    
+    }
+
+    &-group{
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content:center;
+        gap: 32px;
+
+        .card{
+            width: 100%;
+            margin: 0 0 48px 0;
+
+            @media(min-width:600px){
+                width: calc(100%/2 - 16px);
+            }
+
+            @media(min-width:992px){
+                width: calc(100%/3 - 22px);
+            }
+
+        
+            &:last-child{ // Elegimos los 3 últimos items
+                margin: 0;
+            }
+
+            @media(min-width:600px){
+                &:nth-last-child(-n+2){ // Elegimos los 2 últimos items
+                    margin: 0;
+                }
+            }
+
+            @media(min-width:992px){
+                &:nth-last-child(-n+3){ // Elegimos los 3 últimos items
+                    margin: 0 0 0 0;
+                }
+            }
+        }
+
+        &--2col{
+
+            gap:64px;
+
+            .card{
+
+                width: 100%;
+                max-width: 400px;
+                margin: 0 0 24px 0;
+    
+                @media(min-width:769px){
+                    width: calc(100%/2 - 32px);
+                    max-width: 100%;
+                }
+            }
+        }
+
+        &--4col{
+            
+            gap:64px;
+
+           
+
+            @media(min-width:1199px){
+                gap:32px;
+            }
+
+            .card{
+
+                width: 100%;
+                max-width: 400px;
+                margin: 0 0 24px 0;
+    
+                @media(min-width:769px){
+                    width: calc(100%/2 - 32px);
+                    max-width: 100%;
+                }
+
+                @media(min-width:1199px){
+                    width: calc(100%/4 - 24px);
+
+                    &:nth-last-child(-n+4){ // Elegimos los 4 últimos items
+                        margin: 0 0 0 0;
+                    }
+                }
+
+                .card__image{
+
+
+                    height: 110px;
+                }
+            }
+        }
+
+        &--5col{
+            
+             gap:64px;
+
+            @media(min-width:1199px){
+                gap:16px;
+            }
+
+            .card{
+
+                width: 100%;
+                max-width: 400px;
+                margin: 0 0 24px 0;
+    
+                @media(min-width:769px){
+                    width: calc(100%/2 - 32px);
+                    max-width: 100%;
+                }
+
+                @media(min-width:1199px){
+                    width: calc(100%/5 - 13px);
+
+                    &:nth-last-child(-n+4){ // Elegimos los 4 últimos items
+                        margin: 0 0 0 0;
+                    }
+                }
+
+                .card__image{
+
+
+                    @media(min-width: 769px){
+                        height: 380px;
+                    }
+
+                    @media(min-width: 1199px){
+                        height: 200px;
+                    }
+                }
+            }
+        }
+
+        &--center{
+            text-align:center;
+
+            .card__info-header > div:last-child{
+                text-align:center;
+            }
+        }
+    
+        &--right{
+            text-align:right;
+        }
+    }
+
+    
+}
+
+// CUSTOM
+
+.mc-custom--height-description{
+
+    .card__info-description{
+        overflow: auto;
+        height: 148px;
+        padding: 0 16px 0 0;
+    }
+}
+
+
+.mc-custom--extra-image{
+
+    .card__image{
+
+        height: 250px;
+
+        @media(min-width:769px){
+            height: 380px;
+        }
+    } 
+}
+
+
+.mc-custom--icon{
+
+    .card__image{
+
+        height: 100px !important;
+        background-image: none;
+
+        img{
+            object-fit:contain;
+        }
+    } 
+}
+
+

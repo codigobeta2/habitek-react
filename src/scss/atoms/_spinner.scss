@@ -1,0 +1,17 @@
+.spinner {
+    border: 2px solid #000000;
+    border-left-color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    animation: spin 1s linear infinite;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    margin:24px 0 0 -12px; /* Ajustar según el tamaño del spinner */
+    display: none; /* Oculto por defecto */
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
